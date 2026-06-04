@@ -1,0 +1,298 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  <link href="./input.css" rel="stylesheet">
+</head>
+<body>
+    <a href="#"><div class="to-top" id="TTB"><img src="./assets/up-arrow.svg" alt="up-arrow"></div></a>
+    <div class="cursor-dot"></div>
+
+    <div class="w-full min-h-[85vh] h-fit flex flex-wrap justify-center align-middle gap-8 fade-in-up relative" id="top">
+        <div class="bg"></div>
+
+        <!-- Modal -->
+         <div class="modal-web" id="modalWeb">
+            <div class="modal-pop">
+            <span class="modal-x" id="modalClose"></span>
+                <div class="div-block">
+                    <img src="images/ph.png">
+                </div>
+                <div class="div-block">
+                    <p>Text For Ref</p>
+                </div>
+            </div>
+         </div>
+
+        <!-- Navbar -->
+        <div id="navbar" class="nav-no-scroll h-32 p-8 rounded-2xl flex flex-row justify-between items-center sticky top-5 z-50 fade-in-up-slow glass ">
+            <div class="flex w-24 justify-between logo">
+                <a href="#">
+                    <img src="./assets/logo.png" alt="Clay's Logo" class="w-fit object-cover">
+                    <!-- <p class="text-3xl font-bold w-full underline">Kimauri Clay</p> -->
+                </a>
+            </div>
+            <div class="w-full flex justify-end right-0">
+                <div class="hidden lg:flex flex-row gap-8 text-base lg:text-2xl">
+                    <a class="lift" href="#featured-projects">Featured Projects</a>
+                    <a class="lift" href="#skills">Skills</a>
+                    <a class="lift" href="#bio">About Me</a>
+                </div>
+                
+            </div>
+                <div class="hamburger" id="hamburger">
+                <span class="hb-line"></span>
+                <span class="hb-line"></span>
+                <span class="hb-line"></span>
+            </div>
+
+            <div class="nav-menu  black-glass" id="navMenu">
+                    <a href="#featured-projects">Featured Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#bio">About Me</a>
+            </div>
+
+        </div>
+
+        <div class="w-full min-h-[85vh] h-fit flex flex-wrap justify-center align-middle p-5 gap-8 mb-16 overflow-hidden">
+
+        <!-- Hero -->
+
+        <div class="flex flex-col-reverse lg:grid lg:grid-cols-[auto_1fr] lg:flex-row justify-center items-center content-center gap-8 w-[90%] h-fit m-10 ">
+                <div class="flex flex-col gap-8 items-start justify-center mt-8 w-full">
+                    <div class="flex flex-col gap-6 text-left">
+                        <p class="text-base typewriter-css-dis w-full thisiswhite" id="phraseText"></p>
+                        <p class="text-4xl typewriter-css w-fit thisiswhite highlight">Kimauri Clay</p>
+                        <p class="text-3xl thisiswhite">Developer & Artistic Creative</p>
+                        <p class="text-2xl thisiswhite">Building immersive web experiences, brands, and media-driven projects.</p>
+                    </div>
+                    <span class="w-full h-2 highlight fade-in-up-slower"></span>
+                    <div class="w-full flex flex-col lg:grid lg:grid-flow-row lg:grid-cols-2 gap-5 items-center fade-in-up-slowest">
+                        <div class="flex flex-row w-75 gap-5 items-center p-3 glass" id="glow">
+                            <img src="./images/ph.png" alt="chip" class="object-cover w-16 rounded-full">
+                            <p class="text-2xl thisiswhite">Web Developer</p>
+                        </div>
+                        <div class="flex flex-row w-75 gap-5 items-center p-3 rounded-3xl glass glow" id="glow">
+                            <img src="./images/ph.png" alt="chip" class="object-cover w-16 rounded-full">
+                            <p class="text-2xl thisiswhite">Video Editor</p>
+                        </div>
+                        <div class="flex flex-row w-75 gap-5 items-center p-3 rounded-3xl glass glow" id="glow">
+                            <img src="./images/ph.png" alt="chip" class="object-cover w-16 rounded-full">
+                            <p class="text-2xl thisiswhite">Designer</p>
+                        </div>
+                        <div class="flex flex-row w-75 gap-5 items-center p-3 rounded-3xl glass glow" id="glow">
+                            <img src="./images/ph.png" alt="chip" class="object-cover w-16 rounded-full">
+                            <p class="text-2xl thisiswhite">Creator</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-end gap-8 fade-in-right">
+                    <a href="https://www.instagram.com/itsjust_klaymorr" target="_blank">
+                        <div class="spin-card-container">
+                        <div class="spin-card">
+
+                            <div class="front-card">
+                            </div>
+
+                            <div class="back-card">
+                                <img src="./assets/back.png" alt="Back Image"/>
+                            </div>
+
+                        </div>
+                        </div>
+                    </a>
+                </div>
+        </div>
+
+        <!-- Featured Projects -->
+
+        <div class="w-[90%] mb-16 fade-in-up" id="featured-projects">
+            <h2 class="text-4xl mb-16">Featured Projects</h2>
+
+            <div class="flex flex-col lg:grid lg: grid-cols-[1fr_1fr] gap-8 justify-between">
+                <div class="flex flex-col gap-2 fill-box">
+                    <div class="flex w-full h-50 lg:h-96 drop-shadow-xl overflow-hidden rounded-xl">
+                        <img src="./images/KYM.png" alt="project" class=" w-full h-full object-cover img-fill">
+                    </div>
+                    <p class="text-2xl lg:text-4xl font-bold mt-3">KLAY YAPS MUSIC</p>
+                    <p>Date Deployed: 00 - 00 - 0000</p>
+                    <div class="flex flex-col gap-2 mt-3">
+                        <a href=""><button class="p-3 bg-black rounded-xl w-full cursor-pointer border-white border-2 transition duration-300 ease-in-out hover:bg-white hover:text-black">Coming Soon</button></a>
+                        <button class="p-3 bg-black rounded-xl w-full cursor-pointer border-white border-2 transition duration-300 ease-in-out hover:bg-white hover:text-black text-center" id="modalPop">Read About It</button>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-2 fill-box">
+                    <div class="flex w-full h-50 lg:h-96 drop-shadow-xl overflow-hidden rounded-xl">
+                        <img src="./images/OSIK.png" alt="project" class=" w-full h-full object-cover img-fill">
+                    </div>
+                    <p class="text-2xl lg:text-4xl font-bold mt-3">Only Speak In Kode</p>
+                    <p>Date Deployed: 00 - 00 - 0000</p>
+                    <div class="flex flex-col gap-2 mt-3">
+                        <a href=""><button class="p-3 bg-black rounded-xl w-full cursor-pointer border-white border-2 transition duration-300 ease-in-out hover:bg-white hover:text-black">Coming Soon</button></a>
+                        <a href="#"><button class="p-3 bg-black rounded-xl w-full cursor-pointer border-white border-2 transition duration-300 ease-in-out hover:bg-white hover:text-black">Read About It</button></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Skills -->
+        <div class="w-[90%] mb-16 fade-in-up" id="skills">
+            <h2 class="text-4xl mb-16">Skilled In:</h2>
+            <div class="flex overflow-x-auto overflow-y-hidden whitespace-nowrap scroll-smooth snap-x">
+
+
+                <div class="grid grid-flow-col grid-rows-2 gap-4 lg:grid-cols-3 lg:grid-flow-row lg:gap-10 lg:p-4 lg:justify-center lg:w-full">
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex justify-center w-25 h-25 rounded-full p-2 overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/html.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">HTML</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex justify-center w-25 h-25 rounded-full p-2 pt-4 overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/css.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">CSS</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex justify-center w-25 h-25 rounded-full p-2 pt-4 overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/javascript.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">JavaScript</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 p-1 border-gray-400 thisiswhite2">
+                            <img src="./assets/tailwind.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Tailwind</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/renpy.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">RenPy</p>
+                    </div>
+                
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full p-4 overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/vscode.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">VSCode</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/after-effects.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">After Effects</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/photoshop.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Photoshop</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/illustrator.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Illustrator</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/capcut.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">CapCut</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/canva.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Canva</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full p-2 overflow-hidden border-2 border-gray-400 thisiswhite2">
+                            <img src="./assets/aesprite.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Aesprite</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/figma.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Figma</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 thisiswhite2 p-4 border-gray-400">
+                            <img src="./assets/twin.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">Twine</p>
+                    </div>
+
+                    <div class="flex items-center gap-5 skill-chip">
+                        <div class="flex w-25 h-25 rounded-full overflow-hidden border-2 border-gray-400">
+                            <img src="./assets/fl-studio.webp" alt="skill" class="w-full h-full object-cover">
+                        </div>
+                        <p class="text-3xl">FL Studio</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Bio Section -->
+
+        <div class="w-[90%] fade-in-up" id="bio">
+            <h2 class="text-4xl mb-16">About Me</h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 w-full">
+                <div>
+                    <div class="flex w-full h-150 shadow-2xl rounded-2xl overflow-hidden">
+                        <img class="object-cover w-full h-full" src="images/ph.png" alt="portrait">
+                    </div>
+                </div>
+                <div class="w-full">
+                    <p class="text-2xl lg:text-4xl">I am <span class="font-bold text-lg lg:text-3xl">Kimauri Clay</span>, a creative mind with the drive and desire to grow within every field that I walk through. When I’m not putting in hours to my craft you can find me training in calisthenics, drawing, writing, listening deeply to music, or locked into very intense chess matches.</p><br>
+                    <p class="text-2xl lg:text-4xl">My career goal is to incorporate artistic values into all of my work. Whether it’s in web development, graphic design, video editing, or music, I’m always looking to move past base level work and push boundaries to give a project life and its own identity.</p><br>
+                    <p class="text-2xl lg:text-4xl"> Feel free to contact me: <br> Email: kimauri.clay.work@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+        <!-- Footer -->
+
+        <div class="bg-gray-800 w-full grid grid-cols-1 lg:grid lg:grid-cols-[1fr_1fr_1fr]">
+            <div class="flex items-center justify-center w-full h-full ">
+                <p class="text-3xl">Kimauri Clay</p>
+            </div>
+            <div class="flex w-full h-full justify-center items-center">
+                <p><span id="year" class="text-xl mr-1"></span> All rights reserved.</p>
+            </div>
+            <div class="flex w-full h-full">
+
+            </div>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
